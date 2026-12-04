@@ -78,10 +78,6 @@ impl GridState {
             .filter(|s| !s.is_empty())
     }
 
-    pub fn clock(&self) -> u64 {
-        self.clock
-    }
-
     /// Igualdad de contenido ignorando el reloj local (que depende del historial de escrituras locales).
     pub fn same_content(&self, other: &Self) -> bool {
         self.cells == other.cells
